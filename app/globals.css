@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-playfair-display);
+
+  --color-primary: #0c2038;
+  --color-secondary: #b58a29;
+}
+
+@utility section-spacing {
+  @apply py-14 sm:py-16 lg:py-20;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair-display), serif;
+}

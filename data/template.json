@@ -1,0 +1,613 @@
+{
+  "common": {
+    "globalUI": {
+      "loadingText": "Loading WedBliss Experience...",
+      "notFoundText": "Page Not Found"
+    },
+    "Footer": {
+      "logoImage": "/main logo/light-logo.png",
+      "logoAlt": "Embassies & Consulates",
+      "copyrightText": "Embassies & Consulates. All Rights Reserved. Powered by Lestow",
+      "description": "Official information and consular services from our embassies and consulates worldwide.",
+      "socialLinks": [
+        {
+          "icon": "facebook",
+          "url": "https://www.facebook.com/",
+          "label": "Facebook"
+        },
+        {
+          "icon": "twitter",
+          "url": "https://x.com/",
+          "label": "X"
+        },
+        {
+          "icon": "instagram",
+          "url": "https://www.instagram.com/",
+          "label": "Instagram"
+        },
+        {
+          "icon": "linkedin",
+          "url": "https://www.linkedin.com/",
+          "label": "LinkedIn"
+        },
+        {
+          "icon": "youtube",
+          "url": "https://www.youtube.com/",
+          "label": "YouTube"
+        }
+      ],
+      "quickLinks": [
+        {
+          "label": "Home",
+          "url": "#home"
+        },
+        {
+          "label": "About",
+          "url": "#about"
+        },
+        {
+          "label": "Services",
+          "url": "#services"
+        },
+        {
+          "label": "Embassies & Consulates",
+          "url": "#embassies"
+        },
+        {
+          "label": "FAQ",
+          "url": "#faq"
+        },
+        {
+          "label": "Contact",
+          "url": "#contact"
+        }
+      ],
+      "servicesLinks": [
+        {
+          "label": "Visa Services",
+          "url": "#services"
+        },
+        {
+          "label": "Passport Services",
+          "url": "#services"
+        },
+        {
+          "label": "Document Legalization",
+          "url": "#services"
+        },
+        {
+          "label": "Consular Assistance",
+          "url": "#services"
+        },
+        {
+          "label": "Citizen Support",
+          "url": "#services"
+        },
+        {
+          "label": "Appointments",
+          "url": "#contact"
+        }
+      ],
+      "contactInfo": {
+        "address": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210",
+        "phone": "+1 (000) 000-0000.",
+        "email": "info@xyz.com",
+        "title": "Contact Information",
+        "items": [
+          {
+            "icon": "map-pin",
+            "value": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210",
+            "href": ""
+          },
+          {
+            "icon": "phone",
+            "value": "+1 (000) 000-0000.",
+            "href": "tel:+12025550100"
+          },
+          {
+            "icon": "mail",
+            "value": "info@xyz.com",
+            "href": "mailto:info@xyz.com"
+          }
+        ]
+      },
+      "backgroundImage": "/other/mission-world-map.webp",
+      "legalLinks": [
+        {
+          "label": "Privacy Policy",
+          "href": ""
+        },
+        {
+          "label": "Terms & Conditions",
+          "href": ""
+        }
+      ],
+      "quickLinksTitle": "Quick Links",
+      "servicesTitle": "Consular Services"
+    }
+  },
+  "categories": {
+    "WedBliss": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "WedBlissHeader2": {
+              "logo": "/main logo/logo.png",
+              "logoAlt": "Diplomatic Enclave — Embassies & Consulates",
+              "navLinks": [
+                {
+                  "id": "nl-home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "nl-about",
+                  "label": "About",
+                  "url": "#about"
+                },
+                {
+                  "id": "nl-services",
+                  "label": "Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "nl-why-choose-us",
+                  "label": "Why Choose Us",
+                  "url": "#why-choose-us"
+                },
+                {
+                  "id": "nl-testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "nl-contact",
+                  "label": "Contact",
+                  "url": "#contact"
+                },
+                {
+                  "id": "nl-faq",
+                  "label": "FAQ",
+                  "url": "#faq"
+                }
+              ],
+              "contactButton": {
+                "text": "Book Appointment",
+                "url": "#contact"
+              }
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "WedBlissHero2": {
+              "subtitle": "Embassies & Consulates",
+              "title1": "Global Connections,",
+              "title2": "Trusted Diplomatic Services",
+              "description": "Your gateway to visa assistance, passport services and reliable consular support, connecting citizens with diplomatic missions worldwide.",
+              "image1": "/other/hero-1.webp",
+              "imageAlt": "Embassy building with international flags",
+              "buttons": [
+                {
+                  "label": "Book an Appointment",
+                  "href": "#contact",
+                  "icon": "calendar",
+                  "variant": "primary"
+                },
+                {
+                  "label": "Explore Services",
+                  "href": "#services",
+                  "icon": "arrow-right",
+                  "variant": "secondary"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "WedBlissAboutUs2": {
+              "subtitle": "About Us",
+              "title1": "Our Diplomatic Mission",
+              "description1": "We represent our country abroad, foster stronger international relations, and provide reliable consular services to citizens and residents with professionalism and care.",
+              "imageMain": "/other/embassy-mission.webp",
+              "imageAlt": "Black and gold Embassy & Consulate plaque on a limestone wall",
+              "mapImage": "/other/mission-world-map.webp",
+              "buttonText": "Learn More",
+              "details": "Embassies represent their country and maintain relations with host governments. Consulates support citizens abroad and help people access services such as passport assistance and visa information."
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "WedBlissServices2": {
+              "subtitle": "Our Services",
+              "title1": "Consular & Citizen Services",
+              "description": "A wide range of services for travelers, residents, and our citizens abroad.",
+              "services": [
+                {
+                  "id": 1,
+                  "title": "Visa Services",
+                  "description": "Apply for a visa, check requirements, and track your application.",
+                  "icon": "visa",
+                  "category": "Visa"
+                },
+                {
+                  "id": 2,
+                  "title": "Passport Services",
+                  "description": "Renew, replace, or apply for a new passport.",
+                  "icon": "passport",
+                  "category": "Passports"
+                },
+                {
+                  "id": 3,
+                  "title": "Document Legalization",
+                  "description": "Authenticate and legalize official documents.",
+                  "icon": "document",
+                  "category": "Documents"
+                },
+                {
+                  "id": 4,
+                  "title": "Consular Assistance",
+                  "description": "Support in emergencies, legal matters, and citizen welfare.",
+                  "icon": "users",
+                  "category": "Consular"
+                },
+                {
+                  "id": 5,
+                  "title": "Appointments",
+                  "description": "Book, reschedule, or manage your consular appointments.",
+                  "icon": "calendar",
+                  "category": "Bookings"
+                },
+                {
+                  "id": 6,
+                  "title": "Citizen Support",
+                  "description": "Guidance for nationals living, working, or traveling abroad.",
+                  "icon": "headset",
+                  "category": "Support"
+                }
+              ]
+            }
+          }
+        },
+        "WhatWeDo": {
+          "variants": {
+            "WedBlissWhatWeDo2": {
+              "subtitle": "Why Choose Us",
+              "title1": "A Trusted Address for the Diplomatic Community",
+              "image": "/other/why-choose-bg.webp",
+              "features": [
+                {
+                  "id": 1,
+                  "icon": "shield",
+                  "title": "24x7 Security",
+                  "description": "Multi-layered security with controlled access and round-the-clock monitoring."
+                },
+                {
+                  "id": 2,
+                  "icon": "lock",
+                  "title": "Privacy Standards",
+                  "description": "Complete discretion and a secure, peaceful environment."
+                },
+                {
+                  "id": 3,
+                  "icon": "map-pin",
+                  "title": "Exclusive Location",
+                  "description": "Close to embassies, consulates, business hubs and international schools."
+                }
+              ],
+              "imageAlt": "Advanced security surveillance at a diplomatic residence"
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "WedBlissTestimonials2": {
+              "subtitle": "Testimonials",
+              "title1": "Trusted by the Global Community",
+              "description": "Discover the experiences of citizens and international visitors who have benefited from our diplomatic and consular services.",
+              "testimonials": [
+                {
+                  "id": 1,
+                  "name": "Sarah Williams",
+                  "location": "International Traveler",
+                  "quote": "The visa application process was smooth and well-organized. The consular team provided clear guidance at every step, making the entire experience convenient and stress-free.",
+                  "avatar": "/other/person-1.jfif"
+                },
+                {
+                  "id": 2,
+                  "name": "David Chen",
+                  "location": "Business Professional",
+                  "quote": "I received excellent support with my document legalization. The staff were professional, knowledgeable, and responsive throughout the entire process.",
+                  "avatar": "/other/person-2.jfif"
+                },
+                {
+                  "id": 3,
+                  "name": "Michelle Anderson",
+                  "location": "International Resident",
+                  "quote": "The diplomatic and consular services exceeded my expectations. From scheduling my appointment to receiving assistance, every step was handled with professionalism, efficiency, and genuine care.",
+                  "avatar": "/other/person-3.jfif"
+                },
+                {
+                  "id": 4,
+                  "name": "James Wilson",
+                  "location": "Corporate Executive",
+                  "quote": "The team made my international relocation much easier. Their timely assistance and attention to detail helped me complete all the necessary formalities without unnecessary delays.",
+                  "avatar": "/other/person-4.jfif"
+                },
+                {
+                  "id": 5,
+                  "name": "Sophia Martinez",
+                  "location": "Expat Resident",
+                  "quote": "I truly appreciate the friendly and reliable support provided by the consular staff. Their commitment to helping international residents made a significant difference in my experience.",
+                  "avatar": "/other/person-5.jfif"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "WedBlissFaq2": {
+              "subtitle": "FAQ",
+              "title1": "Frequently Asked Questions",
+              "description": "Find quick answers to common questions about our services.",
+              "image": "/other/faq-consular-services.webp",
+              "faqs": [
+                {
+                  "id": 1,
+                  "question": "How can I apply for a visa?",
+                  "answer": "Visit the official website of the relevant embassy or consulate, complete the visa application form, prepare the required documents and schedule an appointment if necessary."
+                },
+                {
+                  "id": 2,
+                  "question": "What documents are required for a passport renewal?",
+                  "answer": "You generally need your existing passport, a completed application form, recent passport-sized photographs and proof of identity. Requirements may vary depending on your nationality."
+                },
+                {
+                  "id": 3,
+                  "question": "How do I book a consular appointment?",
+                  "answer": "Visit the relevant embassy's official appointment portal, select your required service, choose an available date and time, and complete the booking process."
+                },
+                {
+                  "id": 4,
+                  "question": "What assistance is available for citizens in an emergency?",
+                  "answer": "Consular assistance may include support for lost passports, accidents, medical emergencies, legal difficulties and other urgent situations while traveling abroad."
+                },
+                {
+                  "id": 5,
+                  "question": "How can I get my documents legalized?",
+                  "answer": "Contact the relevant embassy or consulate to confirm the authentication requirements, submit your original documents and complete the applicable legalization process."
+                },
+                {
+                  "id": 6,
+                  "question": "How can I contact my nearest embassy or consulate?",
+                  "answer": "Use the official diplomatic mission directory to find your nearest embassy or consulate, including its contact information, office hours and available services."
+                }
+              ],
+              "imageAlt": "A consular officer explaining paperwork to a visitor at an embassy reception desk"
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "WedBlissContact2": {
+              "subtitle": "Contact",
+              "title1": "Get in Touch",
+              "description": "We're here to assist you with your consular and diplomatic inquiries.",
+              "contactInfo": {
+                "phone": "+1 (000) 000-0000.",
+                "email": "info@xyz.com",
+                "address": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210"
+              },
+              "form": {
+                "title": "Send Us an Enquiry",
+                "buttonText": "Send Message",
+                "fields": [
+                  {
+                    "name": "fullName",
+                    "type": "text",
+                    "placeholder": "Full Name *",
+                    "required": true
+                  },
+                  {
+                    "name": "email",
+                    "type": "email",
+                    "placeholder": "Email Address *",
+                    "required": true
+                  },
+                  {
+                    "name": "subject",
+                    "type": "select",
+                    "placeholder": "Select Subject",
+                    "required": true,
+                    "options": [
+                      "Visa Services",
+                      "Passport Services",
+                      "Document Legalization",
+                      "Consular Assistance",
+                      "Book an Appointment",
+                      "General Enquiry"
+                    ]
+                  },
+                  {
+                    "name": "message",
+                    "type": "textarea",
+                    "placeholder": "Your Message *",
+                    "required": true
+                  }
+                ]
+              },
+              "items": [
+                {
+                  "id": 1,
+                  "icon": "map-pin",
+                  "label": "Address",
+                  "value": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210",
+                  "href": ""
+                },
+                {
+                  "id": 2,
+                  "icon": "phone",
+                  "label": "Phone",
+                  "value": "+1 (000) 000-0000.",
+                  "href": "tel:+12025550100"
+                },
+                {
+                  "id": 3,
+                  "icon": "mail",
+                  "label": "Email",
+                  "value": "info@xyz.com",
+                  "href": "mailto:info@xyz.com"
+                }
+              ],
+              "map": {
+                "title": "Our Location",
+                "address": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210",
+                "location": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210",
+                "zoom": 15,
+                "buttonText": "View on Map"
+              }
+            }
+          }
+        },
+        "Embassies": {
+          "variants": {
+            "WedBlissEmbassies2": {
+              "subtitle": "Embassies & Consulates",
+              "title": "Mission Directory & Proximity Map",
+              "description": "Explore our network of embassies, consulates and international diplomatic missions. Discover nearby locations and connect with representatives for essential diplomatic and consular services.",
+              "map": {
+                "location": {
+                  "latitude": 28.5985,
+                  "longitude": 77.1888
+                },
+                "zoom": 13,
+                "buttonText": "View Full Mission Map"
+              },
+              "items": [
+                {
+                  "id": 1,
+                  "name": "Embassy of United States",
+                  "country": "United States",
+                  "flagImage": "/other/us.png",
+                  "distance": "0.8 km",
+                  "location": "Diplomatic Zone",
+                  "coordinates": [
+                    28.5985,
+                    77.1888
+                  ]
+                },
+                {
+                  "id": 2,
+                  "name": "British High Commission",
+                  "country": "United Kingdom",
+                  "flagImage": "/other/gb.png",
+                  "distance": "1.2 km",
+                  "location": "Diplomatic Zone",
+                  "coordinates": [
+                    28.6052,
+                    77.1945
+                  ]
+                },
+                {
+                  "id": 3,
+                  "name": "Embassy of France",
+                  "country": "France",
+                  "flagImage": "/other/fr.png",
+                  "distance": "1.5 km",
+                  "location": "Diplomatic Zone",
+                  "coordinates": [
+                    28.5924,
+                    77.1845
+                  ]
+                },
+                {
+                  "id": 4,
+                  "name": "Embassy of Germany",
+                  "country": "Germany",
+                  "flagImage": "/other/de.png",
+                  "distance": "2.1 km",
+                  "location": "Diplomatic Zone",
+                  "coordinates": [
+                    28.5895,
+                    77.1982
+                  ]
+                },
+                {
+                  "id": 5,
+                  "name": "Embassy of Japan",
+                  "country": "Japan",
+                  "flagImage": "/other/jp.png",
+                  "distance": "2.4 km",
+                  "location": "Diplomatic Zone",
+                  "coordinates": [
+                    28.6092,
+                    77.1805
+                  ]
+                },
+                {
+                  "id": 6,
+                  "name": "Embassy of Italy",
+                  "country": "Italy",
+                  "flagImage": "/other/it.png",
+                  "distance": "2.8 km",
+                  "location": "Diplomatic Zone",
+                  "coordinates": [
+                    28.6012,
+                    77.2055
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "shared": {
+          "Header": "WedBlissHeader2",
+          "Footer": "WedBlissFooter2"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "HeroSection",
+                "component": "WedBlissHero2"
+              },
+              {
+                "key": "AboutUs",
+                "component": "WedBlissAboutUs2"
+              },
+              {
+                "key": "Services",
+                "component": "WedBlissServices2"
+              },
+              {
+                "key": "WhatWeDo",
+                "component": "WedBlissWhatWeDo2"
+              },
+              {
+                "key": "Embassies",
+                "component": "WedBlissEmbassies2"
+              },
+              {
+                "key": "Testimonials",
+                "component": "WedBlissTestimonials2"
+              },
+              {
+                "key": "Faq",
+                "component": "WedBlissFaq2"
+              },
+              {
+                "key": "Contact",
+                "component": "WedBlissContact2"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
