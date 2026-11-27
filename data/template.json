@@ -5,7 +5,7 @@
       "notFoundText": "Page Not Found"
     },
     "Footer": {
-      "logoImage": "/main logo/light-logo.png",
+      "logoImage": "/main logo/light-logo.webp",
       "logoAlt": "Embassies & Consulates",
       "copyrightText": "Embassies & Consulates. All Rights Reserved. Powered by Lestow",
       "description": "Official information and consular services from our embassies and consulates worldwide.",
@@ -132,7 +132,7 @@
         "Header": {
           "variants": {
             "WedBlissHeader2": {
-              "logo": "/main logo/logo.png",
+              "logo": "/main logo/logo.webp",
               "logoAlt": "Diplomatic Enclave — Embassies & Consulates",
               "navLinks": [
                 {
@@ -275,29 +275,29 @@
           "variants": {
             "WedBlissWhatWeDo2": {
               "subtitle": "Why Choose Us",
-              "title1": "A Trusted Address for the Diplomatic Community",
+              "title1": "Your Trusted Partner in Diplomatic Services",
               "image": "/other/why-choose-bg.webp",
               "features": [
                 {
                   "id": 1,
                   "icon": "shield",
-                  "title": "24x7 Security",
-                  "description": "Multi-layered security with controlled access and round-the-clock monitoring."
+                  "title": "Consular Assistance",
+                  "description": "Dedicated guidance and support for citizens, international visitors and consular requirements."
                 },
                 {
                   "id": 2,
                   "icon": "lock",
-                  "title": "Privacy Standards",
-                  "description": "Complete discretion and a secure, peaceful environment."
+                  "title": "Secure & Confidential",
+                  "description": "Professional handling of sensitive documents and personal information with respect for privacy."
                 },
                 {
                   "id": 3,
-                  "icon": "map-pin",
-                  "title": "Exclusive Location",
-                  "description": "Close to embassies, consulates, business hubs and international schools."
+                  "icon": "globe",
+                  "title": "Global Diplomatic Network",
+                  "description": "Connect with embassies, consulates and international missions for essential diplomatic services."
                 }
               ],
-              "imageAlt": "Advanced security surveillance at a diplomatic residence"
+              "imageAlt": "Professional consular assistance and international diplomatic services"
             }
           }
         },
@@ -313,35 +313,35 @@
                   "name": "Sarah Williams",
                   "location": "International Traveler",
                   "quote": "The visa application process was smooth and well-organized. The consular team provided clear guidance at every step, making the entire experience convenient and stress-free.",
-                  "avatar": "/other/person-1.jfif"
+                  "avatar": "/other/person-1.webp"
                 },
                 {
                   "id": 2,
                   "name": "David Chen",
                   "location": "Business Professional",
                   "quote": "I received excellent support with my document legalization. The staff were professional, knowledgeable, and responsive throughout the entire process.",
-                  "avatar": "/other/person-2.jfif"
+                  "avatar": "/other/person-2.webp"
                 },
                 {
                   "id": 3,
                   "name": "Michelle Anderson",
                   "location": "International Resident",
                   "quote": "The diplomatic and consular services exceeded my expectations. From scheduling my appointment to receiving assistance, every step was handled with professionalism, efficiency, and genuine care.",
-                  "avatar": "/other/person-3.jfif"
+                  "avatar": "/other/person-3.webp"
                 },
                 {
                   "id": 4,
                   "name": "James Wilson",
                   "location": "Corporate Executive",
                   "quote": "The team made my international relocation much easier. Their timely assistance and attention to detail helped me complete all the necessary formalities without unnecessary delays.",
-                  "avatar": "/other/person-4.jfif"
+                  "avatar": "/other/person-4.webp"
                 },
                 {
                   "id": 5,
                   "name": "Sophia Martinez",
                   "location": "Expat Resident",
                   "quote": "I truly appreciate the friendly and reliable support provided by the consular staff. Their commitment to helping international residents made a significant difference in my experience.",
-                  "avatar": "/other/person-5.jfif"
+                  "avatar": "/other/person-5.webp"
                 }
               ]
             }
@@ -393,17 +393,17 @@
         "Contact": {
           "variants": {
             "WedBlissContact2": {
-              "subtitle": "Contact",
-              "title1": "Get in Touch",
-              "description": "We're here to assist you with your consular and diplomatic inquiries.",
+              "subtitle": "Contact Us",
+              "title1": "Connect With Our Diplomatic Desk",
+              "description": "Get dedicated assistance with visa applications, passport services, consular enquiries and diplomatic appointments.",
               "contactInfo": {
-                "phone": "+1 (000) 000-0000.",
+                "phone": "+1 (000) 000-0000",
                 "email": "info@xyz.com",
                 "address": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210"
               },
               "form": {
-                "title": "Send Us an Enquiry",
-                "buttonText": "Send Message",
+                "title": "Send a Consular Enquiry",
+                "buttonText": "Submit Enquiry",
                 "fields": [
                   {
                     "name": "fullName",
@@ -420,21 +420,23 @@
                   {
                     "name": "subject",
                     "type": "select",
-                    "placeholder": "Select Subject",
+                    "placeholder": "Select Consular Service *",
                     "required": true,
                     "options": [
                       "Visa Services",
                       "Passport Services",
                       "Document Legalization",
                       "Consular Assistance",
-                      "Book an Appointment",
+                      "Citizen Support",
+                      "Appointment Scheduling",
+                      "Travel & Immigration Enquiry",
                       "General Enquiry"
                     ]
                   },
                   {
                     "name": "message",
                     "type": "textarea",
-                    "placeholder": "Your Message *",
+                    "placeholder": "How Can We Assist You? *",
                     "required": true
                   }
                 ]
@@ -443,31 +445,31 @@
                 {
                   "id": 1,
                   "icon": "map-pin",
-                  "label": "Address",
-                  "value": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210",
+                  "label": "Diplomatic Office",
+                  "value": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 9021",
                   "href": ""
                 },
                 {
                   "id": 2,
                   "icon": "phone",
-                  "label": "Phone",
-                  "value": "+1 (000) 000-0000.",
-                  "href": "tel:+12025550100"
+                  "label": "Consular Helpline",
+                  "value": "+1 (000) 000-0000",
+                  "href": "tel:+0000000000"
                 },
                 {
                   "id": 3,
                   "icon": "mail",
-                  "label": "Email",
+                  "label": "Consular Enquiries",
                   "value": "info@xyz.com",
-                  "href": "mailto:info@xyz.com"
+                  "href": "mailto:consular@example.com"
                 }
               ],
               "map": {
-                "title": "Our Location",
-                "address": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210",
-                "location": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 90210",
+                "title": "Locate Our Diplomatic Office",
+                "address": "3170 Rosewood Lane Unit 200 , Beverly Hills, CA 9021",
+                "location": "Diplomatic Office, Embassy District",
                 "zoom": 15,
-                "buttonText": "View on Map"
+                "buttonText": "Get Directions"
               }
             }
           }
@@ -491,7 +493,7 @@
                   "id": 1,
                   "name": "Embassy of United States",
                   "country": "United States",
-                  "flagImage": "/other/us.png",
+                  "flagImage": "/other/us.webp",
                   "distance": "0.8 km",
                   "location": "Diplomatic Zone",
                   "coordinates": [
@@ -503,7 +505,7 @@
                   "id": 2,
                   "name": "British High Commission",
                   "country": "United Kingdom",
-                  "flagImage": "/other/gb.png",
+                  "flagImage": "/other/gb.webp",
                   "distance": "1.2 km",
                   "location": "Diplomatic Zone",
                   "coordinates": [
@@ -515,7 +517,7 @@
                   "id": 3,
                   "name": "Embassy of France",
                   "country": "France",
-                  "flagImage": "/other/fr.png",
+                  "flagImage": "/other/fr.webp",
                   "distance": "1.5 km",
                   "location": "Diplomatic Zone",
                   "coordinates": [
@@ -527,7 +529,7 @@
                   "id": 4,
                   "name": "Embassy of Germany",
                   "country": "Germany",
-                  "flagImage": "/other/de.png",
+                  "flagImage": "/other/de.webp",
                   "distance": "2.1 km",
                   "location": "Diplomatic Zone",
                   "coordinates": [
@@ -539,7 +541,7 @@
                   "id": 5,
                   "name": "Embassy of Japan",
                   "country": "Japan",
-                  "flagImage": "/other/jp.png",
+                  "flagImage": "/other/jp.webp",
                   "distance": "2.4 km",
                   "location": "Diplomatic Zone",
                   "coordinates": [
@@ -551,7 +553,7 @@
                   "id": 6,
                   "name": "Embassy of Italy",
                   "country": "Italy",
-                  "flagImage": "/other/it.png",
+                  "flagImage": "/other/it.webp",
                   "distance": "2.8 km",
                   "location": "Diplomatic Zone",
                   "coordinates": [
