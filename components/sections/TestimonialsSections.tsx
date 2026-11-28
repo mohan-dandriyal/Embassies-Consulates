@@ -99,7 +99,7 @@ export default function TestimonialsSection() {
       aria-labelledby="testimonials-title"
       className="relative isolate scroll-mt-24
       overflow-hidden
-      section-spacing"
+      section-spacing max-md:pb-8"
     >
       <Container>
         <motion.div

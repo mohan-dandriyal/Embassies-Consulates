@@ -77,56 +77,13 @@ export default function FAQSection() {
       id="faq"
       aria-labelledby="faq-title"
       className="relative isolate scroll-mt-24
-      overflow-hidden bg-[#cbe2fc1a]
+      overflow-hidden bg-[#cbe2fc1a] md:pt-16 pt-4
       "
     >
 
-      <div className="md:block hidden">
-        {/* Left Image */}
-        <motion.div
-          variants={imageVariants}
-          initial={reduceMotion ? false : "hidden"}
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
-          className="group absolute top-0 h-full isolate w-5/12"
-        >
-          <div
-            className="relative h-full overflow-hidden
-             bg-primary/5"
-          >
-            <Image
-              src={FaqData.image}
-              alt={FaqData.imageAlt}
-              width={1200}
-              height={900}
-              sizes="(min-width: 1024px) 40vw,
-              (min-width: 768px) 45vw, 100vw"
-              className="aspect-[1.6] h-full object-cover w-full
-              object-cover transition-transform
-              duration-700 ease-out
-              group-hover:scale-105
-              motion-reduce:transform-none
-              md:aspect-[1.1] lg:aspect-[1.35]"
-            />
-
-            {/* Image Overlay */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute
-              inset-0 bg-linear-to-t
-              from-primary/15 to-transparent"
-            />
-          </div>
-        </motion.div>
-      </div>
-
-      <Container className="grid
-        items-start gap-8
+      <Container className="grid gap-8 section-spacing max-md:pt-8 pt-4
         md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.25fr)]
-        lg:items-center lg:gap-16 section-spacing">
-        <div />
-
-
+        lg:gap-16">
         {/* Right FAQ Content */}
         <motion.div
           variants={containerVariants}
@@ -288,35 +245,26 @@ export default function FAQSection() {
           initial={reduceMotion ? false : "hidden"}
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="group  h-auto isolate w-full md:hidden block"
+          className="group relative isolate aspect-[1.6] overflow-hidden rounded-xl bg-primary/5 md:order-first md:aspect-auto"
         >
-          <div
-            className="relative h-full overflow-hidden
-             bg-primary/5"
-          >
-            <Image
-              src={FaqData.image}
-              alt={FaqData.imageAlt}
-              width={1200}
-              height={900}
-              sizes="(min-width: 1024px) 40vw,
-              (min-width: 768px) 45vw, 100vw"
-              className="aspect-[1.6] h-full object-cover w-full
-              object-cover transition-transform
-              duration-700 ease-out
-              group-hover:scale-105
-              motion-reduce:transform-none
-              md:aspect-[1.1] lg:aspect-[1.35]"
-            />
+          <Image
+            src={FaqData.image}
+            alt={FaqData.imageAlt}
+            fill
+            sizes="(min-width: 1440px) 493px, (min-width: 1024px) 40vw, (min-width: 768px) 37vw, (min-width: 640px) calc(100vw - 64px), calc(100vw - 40px)"
+            className="object-cover transition-transform
+            duration-700 ease-out
+            group-hover:scale-105
+            motion-reduce:transform-none"
+          />
 
-            {/* Image Overlay */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute
-              inset-0 bg-linear-to-t
-              from-primary/15 to-transparent"
-            />
-          </div>
+          {/* Image Overlay */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute
+            inset-0 bg-linear-to-t
+            from-primary/15 to-transparent"
+          />
         </motion.div>
       </Container>
     </section>

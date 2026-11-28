@@ -12,6 +12,8 @@ import "swiper/css";
 
 import { HeroData, ServicesData } from "@/types/template.type";
 
+const arrowClassName = "grid size-11 place-items-center rounded-full border border-white/35 bg-white/10 text-white transition-colors enabled:hover:border-white enabled:hover:bg-white enabled:hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white disabled:opacity-40";
+
 const [titleLead, titleAccent] = ServicesData.title.split(/(?<=&)\s+/);
 
 export default function ServicesSection() {
@@ -21,7 +23,7 @@ export default function ServicesSection() {
         <section
             id="services"
             aria-labelledby="services-title"
-            className="relative isolate scroll-mt-24 overflow-hidden bg-[#101e2a] section-spacing text-white [container-type:inline-size]"
+            className="relative isolate scroll-mt-24 overflow-hidden bg-[#101e2a] section-spacing text-white"
         >
             <Image
                 src={HeroData.backgroundImage}
@@ -44,56 +46,53 @@ export default function ServicesSection() {
                     />
                 </div>
 
-                <div className="w-[90%] ms-auto">
-                    <Swiper
-                        id="services-carousel"
-                        role="region"
-                        aria-label="Consular services"
-                        aria-roledescription="carousel"
-                        modules={[Keyboard, Navigation]}
-                        navigation={{ prevEl: "#services-previous", nextEl: "#services-next" }}
-                        keyboard={{ enabled: true, onlyInViewport: true, pageUpDown: false }}
-                        slidesPerView={1.15}
-                        spaceBetween={12}
-                        breakpoints={{
-                            640: { slidesPerView: 2.5 },
-                            1024: { slidesPerView: 3.5, spaceBetween: 16 },
-                        }}
-                        speed={reduceMotion ? 0 : 300}
-                        grabCursor
-                        className="-mr-5! sm:-mr-8! lg:mr-[calc(-80px-max(0px,(100cqw-1440px)/2))]!"
-                    >
-                        {ServicesData.items.map((service) => {
-                            const photo = `/other/service-${service.icon}.webp`;
+                <Swiper
+                    id="services-carousel"
+                    role="region"
+                    aria-label="Consular services"
+                    aria-roledescription="carousel"
+                    modules={[Keyboard, Navigation]}
+                    navigation={{ prevEl: "#services-previous", nextEl: "#services-next" }}
+                    keyboard={{ enabled: true, onlyInViewport: true, pageUpDown: false }}
+                    slidesPerView={1}
+                    spaceBetween={16}
+                    breakpoints={{
+                        640: { slidesPerView: 2 },
+                        1024: { slidesPerView: 3, spaceBetween: 20 },
+                    }}
+                    speed={reduceMotion ? 0 : 300}
+                    grabCursor
+                >
+                    {ServicesData.items.map((service) => {
+                        const photo = `/other/service-${service.icon}.webp`;
 
-                            return (
-                                <SwiperSlide key={service.id} className="h-auto!">
-                                    <article className="relative isolate flex h-full min-h-[22rem] flex-col overflow-hidden rounded-xl border border-white/25 bg-[#102333] p-5 text-white">
-                                        <Image
-                                            src={photo}
-                                            alt=""
-                                            fill
-                                            sizes="(min-width: 1440px) calc(14.29vw + 171px), (min-width: 1024px) calc(28.57vw - 34px), (min-width: 640px) calc(40vw - 20px), calc(86.96vw - 19px)"
-                                            draggable={false}
-                                            className="pointer-events-none -z-20 object-cover"
-                                        />
-                                        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-linear-to-b from-[#0b1d2a]/65 via-[#0b1d2a]/15 via-35% to-[#0b1d2a] to-95%" />
+                        return (
+                            <SwiperSlide key={service.id} className="h-auto!">
+                                <article className="relative isolate flex h-full min-h-[22rem] flex-col overflow-hidden rounded-xl border border-white/25 bg-[#102333] p-5 text-white">
+                                    <Image
+                                        src={photo}
+                                        alt=""
+                                        fill
+                                        sizes="(min-width: 1440px) 413px, (min-width: 1024px) calc((100vw - 200px) / 3), (min-width: 640px) calc((100vw - 80px) / 2), calc(100vw - 40px)"
+                                        draggable={false}
+                                        className="pointer-events-none -z-20 object-cover"
+                                    />
+                                    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-linear-to-b from-[#0b1d2a]/65 via-[#0b1d2a]/15 via-35% to-[#0b1d2a] to-95%" />
 
-                                        <span className="mb-24 w-fit rounded-md border border-white/35 bg-[#102333]/80 px-2.5 py-1 text-xs font-semibold uppercase">
-                                            {service.category}
-                                        </span>
-                                        <h3 className="mt-auto font-heading text-2xl leading-tight font-bold">
-                                            {service.title}
-                                        </h3>
-                                        <p className="mt-2 min-h-[3lh] text-sm leading-relaxed text-white/90">
-                                            {service.description}
-                                        </p>
-                                    </article>
-                                </SwiperSlide>
-                            );
-                        })}
-                    </Swiper>
-                </div>
+                                    <span className="mb-24 w-fit rounded-md border border-white/35 bg-[#102333]/80 px-2.5 py-1 text-xs font-semibold uppercase">
+                                        {service.category}
+                                    </span>
+                                    <h3 className="mt-auto font-heading text-2xl leading-tight font-bold">
+                                        {service.title}
+                                    </h3>
+                                    <p className="mt-2 min-h-[3lh] text-sm leading-relaxed text-white/90">
+                                        {service.description}
+                                    </p>
+                                </article>
+                            </SwiperSlide>
+                        );
+                    })}
+                </Swiper>
 
                 <div className="mt-6 flex justify-center gap-2.5">
                     <button
@@ -101,7 +100,7 @@ export default function ServicesSection() {
                         type="button"
                         aria-label="Previous service"
                         aria-controls="services-carousel"
-                        className="grid size-10 place-items-center rounded-full border border-white/35 bg-white/10 text-white transition-colors hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white disabled:opacity-40"
+                        className={arrowClassName}
                     >
                         <ArrowLeft size={18} aria-hidden="true" />
                     </button>
@@ -110,7 +109,7 @@ export default function ServicesSection() {
                         type="button"
                         aria-label="Next service"
                         aria-controls="services-carousel"
-                        className="grid size-10 place-items-center rounded-full border border-white bg-white text-primary transition-colors hover:bg-[#f1dfb5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white disabled:opacity-40"
+                        className={arrowClassName}
                     >
                         <ArrowRight size={18} aria-hidden="true" />
                     </button>

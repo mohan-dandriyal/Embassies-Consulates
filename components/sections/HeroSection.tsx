@@ -11,7 +11,6 @@ import {
 } from "framer-motion";
 import {
     ArrowRight,
-    CalendarDays,
     type LucideIcon,
 } from "lucide-react";
 
@@ -22,7 +21,6 @@ const heroData = HeroData
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 const iconMap: Record<string, LucideIcon> = {
-    calendar: CalendarDays,
     "arrow-right": ArrowRight,
 };
 
@@ -85,7 +83,6 @@ export default function HeroSection() {
                 className="pointer-events-none absolute inset-0 -z-10 bg-[#f3f7fc]/90 lg:bg-transparent lg:bg-linear-to-r lg:from-[#f3f7fc] lg:via-[#f3f7fc]/85 lg:via-50% lg:to-transparent"
             />
 
-     
 
             {/* Hero Container */}
             <Container>

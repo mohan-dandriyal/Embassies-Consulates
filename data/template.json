@@ -151,6 +151,11 @@
                   "url": "#services"
                 },
                 {
+                  "id": "nl-embassies",
+                  "label": "Embassies",
+                  "url": "#embassies"
+                },
+                {
                   "id": "nl-why-choose-us",
                   "label": "Why Choose Us",
                   "url": "#why-choose-us"
@@ -161,14 +166,14 @@
                   "url": "#testimonials"
                 },
                 {
-                  "id": "nl-contact",
-                  "label": "Contact",
-                  "url": "#contact"
-                },
-                {
                   "id": "nl-faq",
                   "label": "FAQ",
                   "url": "#faq"
+                },
+                {
+                  "id": "nl-contact",
+                  "label": "Contact",
+                  "url": "#contact"
                 }
               ],
               "contactButton": {
@@ -188,12 +193,6 @@
               "image1": "/other/hero-1.webp",
               "imageAlt": "Embassy building with international flags",
               "buttons": [
-                {
-                  "label": "Book an Appointment",
-                  "href": "#contact",
-                  "icon": "calendar",
-                  "variant": "primary"
-                },
                 {
                   "label": "Explore Services",
                   "href": "#services",

@@ -61,7 +61,7 @@ export default function Header() {
 
         const root = document.documentElement;
         const previousOverflow = root.style.overflow;
-        const desktop = window.matchMedia("(min-width: 64rem)");
+        const desktop = window.matchMedia("(min-width: 80rem)");
         root.style.overflow = "hidden";
 
         function closeOnDesktop() {
@@ -91,10 +91,10 @@ export default function Header() {
             transition={{ duration: 0.55, ease: entranceEase }}
             className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md"
         >
-            <Container compact className="flex min-h-[82px] items-center justify-between gap-4 xl:gap-8">
+            <Container className="flex min-h-[82px] items-center justify-between gap-4">
                 <Brand logo={HeaderData.logo} logoAlt={HeaderData.logoAlt} />
 
-                <nav aria-label="Primary navigation" className="hidden items-center gap-4 lg:flex xl:gap-8">
+                <nav aria-label="Primary navigation" className="hidden items-center gap-4 xl:flex 2xl:gap-6">
                     {HeaderData.navLinks.map((link, index) => {
                         const isActive = link.url === activeLink;
 
@@ -120,7 +120,7 @@ export default function Header() {
                     })}
                 </nav>
 
-                <div className="hidden items-center gap-4 lg:flex">
+                <div className="hidden shrink-0 items-center xl:flex">
                     <motion.a
                         href={HeaderData.contactButton.url}
                         whileHover={reduceMotion ? undefined : { y: -2, scale: 1.015 }}
@@ -139,7 +139,7 @@ export default function Header() {
                     aria-expanded={menuOpen}
                     aria-controls="mobile-navigation"
                     onClick={() => setMenuOpen((open) => !open)}
-                    className="grid size-11 shrink-0 place-items-center rounded-md border border-slate-300 text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary lg:hidden"
+                    className="grid size-11 shrink-0 place-items-center rounded-md border border-slate-300 text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary xl:hidden"
                 >
                     {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
                 </button>
@@ -157,7 +157,7 @@ export default function Header() {
                             animate={{ opacity: 1 }}
                             exit={{ opacity: 0 }}
                             transition={{ duration: reduceMotion ? 0 : 0.22, ease: entranceEase }}
-                            className="absolute inset-x-0 top-full h-[calc(100dvh-100%)] overflow-hidden bg-slate-950/35 lg:hidden"
+                            className="absolute inset-x-0 top-full h-[calc(100dvh-100%)] overflow-hidden bg-slate-950/35 xl:hidden"
                             onClick={(event) => {
                                 if (event.target !== event.currentTarget) return;
                                 setMenuOpen(false);
@@ -172,7 +172,7 @@ export default function Header() {
                                 transition={{ duration: reduceMotion ? 0 : 0.22, ease: entranceEase }}
                                 className="max-h-full overflow-y-auto overscroll-contain border-t border-slate-200 bg-white shadow-md"
                             >
-                                <Container compact className="flex flex-col gap-1 py-4">
+                                <Container className="flex flex-col gap-1 py-4">
                                     {HeaderData.navLinks.map((link) => (
                                         <a
                                             key={link.id}

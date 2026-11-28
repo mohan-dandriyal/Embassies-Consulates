@@ -113,7 +113,6 @@ export default function WhyChooseUsSection() {
           whileInView="visible"
           viewport={{ once: true, amount: 0.15 }}
           className="grid items-center gap-8
-          lg:ml-[20%]
           lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]
           lg:gap-8"
         >
